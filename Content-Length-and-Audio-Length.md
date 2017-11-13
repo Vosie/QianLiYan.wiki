@@ -1,0 +1,1 @@
+QianLiYan used a magic equation from [Stack Overflow post](https://stackoverflow.com/questions/14650681/android-texttospeech-getting-the-audio-time-length). It works well because the audio length and progress bar don't show at notification bar of android. After a few days usage, we can find that it took an hour for playing 20 news post.
